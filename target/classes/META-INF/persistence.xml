@@ -1,0 +1,11 @@
+<property name="jakarta.persistence.jdbc.driver"
+          value="org.postgresql.Driver"/>
+
+<property name="jakarta.persistence.jdbc.url"
+          value="jdbc:postgresql://localhost:5432/parkit"/>
+
+<property name="jakarta.persistence.jdbc.user"
+          value="postgres"/>
+
+<property name="jakarta.persistence.jdbc.password"
+          value="password_kamu"/>
